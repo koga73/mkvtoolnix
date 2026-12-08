@@ -1,28 +1,39 @@
 {
-  "name": "mkvtoolnix",
-  "version": "1.0.0",
-  "description": "Installs MkvToolNix CLI tools cross-platform and provides a light wrapper",
-  "keywords": [
-    "mkv",
-    "tool",
-    "nix",
-    "cli",
-    "header",
-    "metadata"
-  ],
-  "homepage": "https://github.com/koga73/mkvtoolnix#readme",
-  "bugs": {
-    "url": "https://github.com/koga73/mkvtoolnix/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/koga73/mkvtoolnix.git"
-  },
-  "license": "MIT",
-  "author": "AJ Savino",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+	"name": "mkvtoolnix",
+	"version": "0.1.0",
+	"description": "Installs MkvToolNix CLI tools cross-platform and provides a light wrapper",
+	"license": "MIT",
+	"author": "AI",
+	"type": "module",
+	"exports": {
+		"mkvpropedit": "./src/mkvpropedit.js",
+		"mkvinfo": "./src/mkvinfo.js"
+	},
+	"scripts": {
+		"clean": "rimraf ./test/mkv_modified",
+		"postinstall": "node postinstall-mkvtoolnix.js",
+		"test": "mocha"
+	},
+	"keywords": [
+		"mkv",
+		"tool",
+		"nix",
+		"header",
+		"metadata",
+		"mkvpropedit",
+		"mkvinfo"
+	],
+	"homepage": "https://github.com/koga73/mkvtoolnix#readme",
+	"bugs": {
+		"url": "https://github.com/koga73/mkvtoolnix/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/koga73/mkvtoolnix.git"
+	},
+	"devDependencies": {
+		"chai": "^6.3.0",
+		"mocha": "^12.0.3",
+		"rimraf": "^6.1.4"
+	}
 }

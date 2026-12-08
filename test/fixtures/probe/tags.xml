@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Tags>
+	<Tag>
+		<Targets>
+			<TargetTypeValue>50</TargetTypeValue>
+			<TrackUID>6896077162625007561</TrackUID>
+		</Targets>
+		<Simple>
+			<Name>Description</Name>
+			<String>Integration test tag</String>
+		</Simple>
+	</Tag>
+</Tags>
